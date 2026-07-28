@@ -1,0 +1,14 @@
+[project]
+name = "insurance-premium-category"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.140.12",
+    "pandas>=3.0.5",
+    "pydantic>=2.13.4",
+    "scikit-learn==1.6.1",
+    "streamlit>=1.60.0",
+    "uvicorn>=0.51.0",
+]
