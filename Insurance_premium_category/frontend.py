@@ -45,7 +45,7 @@ if st.button("Predict Premium Category"):
             
 
         else:
-            st.error(f"API Error: {response.status_code}")
+           
             st.write(result)
 
     except requests.exceptions.ConnectionError:
